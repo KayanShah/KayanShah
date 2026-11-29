@@ -1,0 +1,20 @@
+version: 2
+updates:
+  # Repeat this block for each ecosystem in the repo (e.g., npm, pip, docker, gomod)
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "daily"
+    # Wait 3 days before adopting new releases to avoid compromised/malicious packages
+    cooldown:
+      default-days: 3
+    # Prevent PR backlog from blocking urgent security patches
+    open-pull-requests-limit: 10
+    # Bundle minor and patch updates into a single PR to reduce review fatigue
+    groups:
+      dependencies:
+        patterns:
+          - "*"
+        update-types:
+          - "minor"
+          - "patch"
