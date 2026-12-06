@@ -26,6 +26,8 @@
 > - `kayan-github-chart-api.onrender.com`
 > - `gh-follower-badge.vercel.app`
 >
+> **Update 6 December 2026:** all of these except `github-trophies.vercel.app` now run on one deployment at `gh.kayanshah.com` (`/streak`, `/cards`, `/graph`, `/pin`, `/chart`, `/badge`), and the old hosts above have been retired. The cache-busting parameters still apply.
+>
 > Bumping the value to the current date changes the URL, so Camo treats it as a new image and fetches it fresh instead of re-serving the pinned copy. A running record of every bump is kept in the cache refresh history log at the bottom of `README.md`.
 >
 > ### Maintenance
