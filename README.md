@@ -16,9 +16,9 @@
   <a href="mailto:hi@kayanshah.com">
     <img src="https://img.shields.io/badge/Email-007ec6?style=flat&logo=icloud&logoColor=white" alt="Email" />
   </a>
-  <img src="https://gh-follower-badge.vercel.app/api/thank-you?_username=KayanShah&_color=007ec6&v=30112026" alt="Thank you" />
-  <img src="https://gh-follower-badge.vercel.app/api/goal?_username=KayanShah&_color=007ec6&v=30112026" alt="Follower goal" />
-  <img src="https://gh-follower-badge.vercel.app/api/stars?_username=KayanShah&_color=007ec6&v=30112026" alt="GitHub stars" />
+  <img src="https://gh.kayanshah.com/badge/api/thank-you?_username=KayanShah&_color=007ec6&v=30112026" alt="Thank you" />
+  <img src="https://gh.kayanshah.com/badge/api/goal?_username=KayanShah&_color=007ec6&v=30112026" alt="Follower goal" />
+  <img src="https://gh.kayanshah.com/badge/api/stars?_username=KayanShah&_color=007ec6&v=30112026" alt="GitHub stars" />
 </p>
 
 
@@ -37,13 +37,13 @@ I'm **Kayan Shah** – a student engineer and programmer based in London. I buil
 
 <p align="center">
   <!-- <img src="https://githubcard.com/KayanShah.svg?d=TSbmwzw5" alt="GitHub Streak" height="99.4px" /> -->
-  <img src="https://github-readme-streak-stats-kayan.vercel.app?user=KayanShah&theme=nord&hide_border=true&t=30112026" height="99.4px" alt="KayanShah's GitHub streak stats" />
+  <img src="https://gh.kayanshah.com/streak?user=KayanShah&theme=nord&hide_border=true&t=30112026" height="99.4px" alt="KayanShah's GitHub streak stats" />
   
-  <img src="https://github-profile-summary-cards-kayan.vercel.app/api/cards/stats?username=KayanShah&theme=nord_dark&t=30112026" width="20%" alt="KayanShah's GitHub stats summary" />
+  <img src="https://gh.kayanshah.com/cards/api/cards/stats?username=KayanShah&theme=nord_dark&t=30112026" width="20%" alt="KayanShah's GitHub stats summary" />
   
-  <img src="https://github-profile-summary-cards-kayan.vercel.app/api/cards/most-commit-language?username=KayanShah&theme=nord_dark&t=30112026" width="20%" alt="KayanShah's most-used languages" />
+  <img src="https://gh.kayanshah.com/cards/api/cards/most-commit-language?username=KayanShah&theme=nord_dark&t=30112026" width="20%" alt="KayanShah's most-used languages" />
   
-  <img src="https://github-profile-summary-cards-kayan.vercel.app/api/cards/productive-time?username=KayanShah&theme=nord_dark&utcOffset=0&t=30112026" width="20%" alt="KayanShah's most productive time of day" />
+  <img src="https://gh.kayanshah.com/cards/api/cards/productive-time?username=KayanShah&theme=nord_dark&utcOffset=0&t=30112026" width="20%" alt="KayanShah's most productive time of day" />
 </p>
 
 ---
@@ -139,12 +139,12 @@ I'm **Kayan Shah** – a student engineer and programmer based in London. I buil
 
 <p align="center">
   <a href="https://github.com/KayanShah/PLFantasyBot2026-27">
-    <img src="https://kayan-github-profile-projects-featu.vercel.app/api/pin/?username=KayanShah&repo=PLFantasyBot2026-27&theme=nord&bg_color=0F3460&hide_border=true&t=30112026" alt="PLFantasyBot2026-27 repo card" />
+    <img src="https://gh.kayanshah.com/pin/api/pin/?username=KayanShah&repo=PLFantasyBot2026-27&theme=nord&bg_color=0F3460&hide_border=true&t=30112026" alt="PLFantasyBot2026-27 repo card" />
   </a>
   &nbsp;
   
   <a href="https://github.com/KayanShah/File-Share">
-    <img src="https://kayan-github-profile-projects-featu.vercel.app/api/pin/?username=KayanShah&repo=File-Share&theme=nord&bg_color=0F3460&hide_border=true&t=30112026" alt="File-Share repo card" />
+    <img src="https://gh.kayanshah.com/pin/api/pin/?username=KayanShah&repo=File-Share&theme=nord&bg_color=0F3460&hide_border=true&t=30112026" alt="File-Share repo card" />
   </a>
 </p>
 
@@ -171,7 +171,7 @@ Make sure to check out our [Habs Gliders Repositories](https://github.com/habs-g
 *Thanks for visiting – check out my public repos below. Much more to come!*
 
 <p align="center">
-  <img src="https://github-readme-activity-graphkayan.vercel.app/graph?username=KayanShah&bg_color=2e3440&color=d8dee9&line=80a1c1&point=ffffff&area=true&area_color=61778f&hide_border=true&t=30112026" width="50%" alt="KayanShah's contribution activity graph"/>
+  <img src="https://gh.kayanshah.com/graph/graph?username=KayanShah&bg_color=2e3440&color=d8dee9&line=80a1c1&point=ffffff&area=true&area_color=61778f&hide_border=true&t=30112026" width="50%" alt="KayanShah's contribution activity graph"/>
 </p>
 
 <p align="center">
@@ -179,7 +179,7 @@ Make sure to check out our [Habs Gliders Repositories](https://github.com/habs-g
 </p>
 
 <p align="center">
-  <img src="https://kayan-github-chart-api.onrender.com/80a1c1/KayanShah?t=30112026" alt="KayanShah's GitHub chart" width="50%"/>
+  <img src="https://gh.kayanshah.com/chart/80a1c1/KayanShah?t=30112026" alt="KayanShah's GitHub chart" width="50%"/>
 </p>
 
 <p align="center">
@@ -193,14 +193,14 @@ Make sure to check out our [Habs Gliders Repositories](https://github.com/habs-g
 <details>
   <summary><i style="color:#2e3440">Want to use any of the dynamic tools in your README?</i></summary>
   
-  - 🔥 [Streak Stats](https://github-readme-streak-stats-kayan.vercel.app) — GitHub streak card
-  - 📊 [Profile Summary Cards](https://github-profile-summary-cards-kayan.vercel.app) — Stats, languages & activity cards
-  - 📈 [Activity Graph](https://github-readme-activity-graphkayan.vercel.app) — Contribution activity graph
-  - 📌 [Project Cards](https://kayan-github-profile-projects-featu.vercel.app) — Pinned repo cards
-  - 📉 [GitHub Chart API](https://kayan-github-chart-api.onrender.com) — Contribution chart for any colour or theme
-  - 💙 [Thank You Badge](https://gh-follower-badge.vercel.app/api/thank-you?_username=YOUR_USERNAME) — Live follower count badge
-  - 🎯 [Goal Badge](https://gh-follower-badge.vercel.app/api/goal?_username=YOUR_USERNAME) — Next follower goal badge
-  - ⭐ [Stars Badge](https://gh-follower-badge.vercel.app/api/stars?_username=YOUR_USERNAME) — Total stars across all repos
+  - 🔥 [Streak Stats](https://gh.kayanshah.com/streak/demo/) — GitHub streak card
+  - 📊 [Profile Summary Cards](https://gh.kayanshah.com/cards/) — Stats, languages & activity cards
+  - 📈 [Activity Graph](https://gh.kayanshah.com/graph/) — Contribution activity graph
+  - 📌 [Project Cards](https://gh.kayanshah.com/pin/) — Pinned repo cards
+  - 📉 [GitHub Chart API](https://gh.kayanshah.com/chart/) — Contribution chart for any colour or theme
+  - 💙 [Thank You Badge](https://gh.kayanshah.com/badge/api/thank-you?_username=YOUR_USERNAME) — Live follower count badge
+  - 🎯 [Goal Badge](https://gh.kayanshah.com/badge/api/goal?_username=YOUR_USERNAME) — Next follower goal badge
+  - ⭐ [Stars Badge](https://gh.kayanshah.com/badge/api/stars?_username=YOUR_USERNAME) — Total stars across all repos
 
 </details>
 
