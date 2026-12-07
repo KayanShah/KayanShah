@@ -16,9 +16,9 @@
   <a href="mailto:hi@kayanshah.com">
     <img src="https://img.shields.io/badge/Email-007ec6?style=flat&logo=icloud&logoColor=white" alt="Email" />
   </a>
-  <img src="https://gh.kayanshah.com/badge/api/thank-you?_username=KayanShah&_color=007ec6&v=30112026" alt="Thank you" />
-  <img src="https://gh.kayanshah.com/badge/api/goal?_username=KayanShah&_color=007ec6&v=30112026" alt="Follower goal" />
-  <img src="https://gh.kayanshah.com/badge/api/stars?_username=KayanShah&_color=007ec6&v=30112026" alt="GitHub stars" />
+  <img src="https://gh.kayanshah.com/badge/api/thank-you?_username=KayanShah&_color=007ec6&v=07122026" alt="Thank you" />
+  <img src="https://gh.kayanshah.com/badge/api/goal?_username=KayanShah&_color=007ec6&v=07122026" alt="Follower goal" />
+  <img src="https://gh.kayanshah.com/badge/api/stars?_username=KayanShah&_color=007ec6&v=07122026" alt="GitHub stars" />
 </p>
 
 
@@ -37,13 +37,13 @@ I'm **Kayan Shah** – a student engineer and programmer based in London. I buil
 
 <p align="center">
   <!-- <img src="https://githubcard.com/KayanShah.svg?d=TSbmwzw5" alt="GitHub Streak" height="99.4px" /> -->
-  <img src="https://gh.kayanshah.com/streak?user=KayanShah&theme=nord&hide_border=true&t=30112026" height="99.4px" alt="KayanShah's GitHub streak stats" />
+  <img src="https://gh.kayanshah.com/streak?user=KayanShah&theme=nord&hide_border=true&t=07122026" height="99.4px" alt="KayanShah's GitHub streak stats" />
   
-  <img src="https://gh.kayanshah.com/cards/api/cards/stats?username=KayanShah&theme=nord_dark&t=30112026" width="20%" alt="KayanShah's GitHub stats summary" />
+  <img src="https://gh.kayanshah.com/cards/api/cards/stats?username=KayanShah&theme=nord_dark&t=07122026" width="20%" alt="KayanShah's GitHub stats summary" />
   
-  <img src="https://gh.kayanshah.com/cards/api/cards/most-commit-language?username=KayanShah&theme=nord_dark&t=30112026" width="20%" alt="KayanShah's most-used languages" />
+  <img src="https://gh.kayanshah.com/cards/api/cards/most-commit-language?username=KayanShah&theme=nord_dark&t=07122026" width="20%" alt="KayanShah's most-used languages" />
   
-  <img src="https://gh.kayanshah.com/cards/api/cards/productive-time?username=KayanShah&theme=nord_dark&utcOffset=0&t=30112026" width="20%" alt="KayanShah's most productive time of day" />
+  <img src="https://gh.kayanshah.com/cards/api/cards/productive-time?username=KayanShah&theme=nord_dark&utcOffset=0&t=07122026" width="20%" alt="KayanShah's most productive time of day" />
 </p>
 
 ---
@@ -139,12 +139,12 @@ I'm **Kayan Shah** – a student engineer and programmer based in London. I buil
 
 <p align="center">
   <a href="https://github.com/KayanShah/PLFantasyBot2026-27">
-    <img src="https://gh.kayanshah.com/pin/api/pin/?username=KayanShah&repo=PLFantasyBot2026-27&theme=nord&bg_color=0F3460&hide_border=true&t=30112026" alt="PLFantasyBot2026-27 repo card" />
+    <img src="https://gh.kayanshah.com/pin/api/pin/?username=KayanShah&repo=PLFantasyBot2026-27&theme=nord&bg_color=0F3460&hide_border=true&t=07122026" alt="PLFantasyBot2026-27 repo card" />
   </a>
   &nbsp;
   
   <a href="https://github.com/KayanShah/File-Share">
-    <img src="https://gh.kayanshah.com/pin/api/pin/?username=KayanShah&repo=File-Share&theme=nord&bg_color=0F3460&hide_border=true&t=30112026" alt="File-Share repo card" />
+    <img src="https://gh.kayanshah.com/pin/api/pin/?username=KayanShah&repo=File-Share&theme=nord&bg_color=0F3460&hide_border=true&t=07122026" alt="File-Share repo card" />
   </a>
 </p>
 
@@ -171,15 +171,15 @@ Make sure to check out our [Habs Gliders Repositories](https://github.com/habs-g
 *Thanks for visiting – check out my public repos below. Much more to come!*
 
 <p align="center">
-  <img src="https://gh.kayanshah.com/graph/graph?username=KayanShah&bg_color=2e3440&color=d8dee9&line=80a1c1&point=ffffff&area=true&area_color=61778f&hide_border=true&t=30112026" width="50%" alt="KayanShah's contribution activity graph"/>
+  <img src="https://gh.kayanshah.com/graph/graph?username=KayanShah&bg_color=2e3440&color=d8dee9&line=80a1c1&point=ffffff&area=true&area_color=61778f&hide_border=true&t=07122026" width="50%" alt="KayanShah's contribution activity graph"/>
 </p>
 
 <p align="center">
-  <img src="https://github-trophies.vercel.app/?username=KayanShah&theme=monokai&no-frame=false&no-bg=false&margin-w=4&t=30112026" width="50%" alt="KayanShah's GitHub trophies"/>
+  <img src="https://github-trophies.vercel.app/?username=KayanShah&theme=monokai&no-frame=false&no-bg=false&margin-w=4&t=07122026" width="50%" alt="KayanShah's GitHub trophies"/>
 </p>
 
 <p align="center">
-  <img src="https://gh.kayanshah.com/chart/80a1c1/KayanShah?t=30112026" alt="KayanShah's GitHub chart" width="50%"/>
+  <img src="https://gh.kayanshah.com/chart/80a1c1/KayanShah?t=07122026" alt="KayanShah's GitHub chart" width="50%"/>
 </p>
 
 <p align="center">
@@ -254,5 +254,6 @@ Format: [DD/MM/YY] -> Dynamic Parameter String
 - [09/11/26] -> v=09112026 / t=09112026
 - [16/11/26] -> v=16112026 / t=16112026
 - [23/11/26] -> v=23112026 / t=23112026
-- [30/11/26] -> v=30112026 / t=30112026   (Current)
+- [30/11/26] -> v=30112026 / t=30112026
+- [07/12/26] -> v=07122026 / t=07122026   (Current)
 ************************************************************ -->
