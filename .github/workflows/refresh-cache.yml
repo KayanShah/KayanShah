@@ -32,6 +32,11 @@ jobs:
       - name: Bump cache-busting dates
         run: node scripts/bump-cache.mjs
 
+      # Render every card once at its new URL before GitHub's image proxy sees it,
+      # so slow cards (e.g. Productive Time) are already cached instead of timing out.
+      - name: Pre-render cards at the new URLs
+        run: node scripts/warm-cache.mjs
+
       - name: Commit and push if changed
         run: |
           if [ -z "$(git status --porcelain)" ]; then
