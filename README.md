@@ -187,7 +187,7 @@ Make sure to check out our [Habs Gliders Repositories](https://github.com/habs-g
 </p>
 
 <p align="center">
-  <img src="https://status.kayanshah.com/api/widget/badge?all=1&r=14" alt="System status" />
+  <img src="https://status-new.kayanshah.com/api/widget/badge?all=1&r=14" alt="System status" />
 </p>
 
 <details>
