@@ -108,8 +108,6 @@ def metrics(root, mode):
         return [], {day.isoformat(): point for day, point in zip(dates, points)}
     if mode == "productive":
         return [], productive_counts(root)
-    if mode == "status":
-        return labels(root), {}
     return text_metrics(root, skip_dates=(mode == "streak"))
 
 

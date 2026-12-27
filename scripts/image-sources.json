@@ -79,11 +79,6 @@
     "mode": "text",
     "expected": "Ranked #"
   },
-  "system-status": {
-    "url": "https://status.kayanshah.com/api/widget/badge?all=1&r=14",
-    "mode": "status",
-    "expected": "Status:"
-  },
   "intro": {
     "url": "https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=3500&pause=1000&color=0F3460&width=560&height=44&lines=Hi+there!+I'm+Kayan+👋;Builder.+Leader.+Engineer.;Welcome+to+my+GitHub!",
     "mode": "fixed",
