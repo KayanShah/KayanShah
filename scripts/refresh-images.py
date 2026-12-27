@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 import argparse
 from concurrent.futures import ThreadPoolExecutor
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 import json
 import re
@@ -74,17 +74,38 @@ def productive_counts(root):
     return {hour: round(height * (value1 - value0) / (y0 - y1)) for hour, height in enumerate(bars)}
 
 
+def graph_days(root):
+    days = [int(node.text or "") for node in root.iter(SVG + "text") if "ct-horizontal" in node.get("class", "")]
+    if not days or any(not 1 <= day <= 31 for day in days):
+        raise ValueError("missing contribution graph dates")
+    return days
+
+
+def date_graph(data, root, today):
+    last_day = graph_days(root)[-1]
+    through = today
+    while through.day != last_day:
+        through -= timedelta(days=1)
+    root.set("data-graph-through", through.isoformat())
+    return re.sub(rb"<svg(?=\s)", f'<svg data-graph-through="{through}"'.encode(), data, count=1)
+
+
 def metrics(root, mode):
     if mode == "calendar":
         return [], {node.attrib["data-date"]: int(node.attrib["data-score"]) for node in root.iter(SVG + "rect")
                     if "data-score" in node.attrib}
     if mode == "graph":
-        days = [node.text for node in root.iter(SVG + "text") if "ct-horizontal" in node.get("class", "")]
+        days = graph_days(root)
         points = [int(node.attrib["{http://gionkunz.github.com/chartist-js/ct}value"])
                   for node in root.iter(SVG + "line") if node.get("class") == "ct-point"]
-        if not days or len(days) != len(points):
+        if len(days) != len(points):
             raise ValueError("missing contribution graph data")
-        return [], dict(zip(days, points))
+        through = date.fromisoformat(root.attrib["data-graph-through"])
+        start = through - timedelta(days=len(days) - 1)
+        dates = [start + timedelta(days=offset) for offset in range(len(days))]
+        if [day.day for day in dates] != days:
+            raise ValueError("contribution graph dates do not match its labels")
+        return [], {day.isoformat(): point for day, point in zip(dates, points)}
     if mode == "productive":
         return [], productive_counts(root)
     if mode == "status":
@@ -132,6 +153,8 @@ def refresh_one(name, source, now, force, threshold):
         return False, False
     after = fetch(source, now)
     root = svg_root(after, expected)
+    if mode == "graph":
+        after = date_graph(after, root, now.date())
     current = metrics(root, mode)
     if after == before:
         return False, True
