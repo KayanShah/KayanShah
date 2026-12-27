@@ -1,6 +1,6 @@
 
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=3500&pause=1000&color=0F3460&width=560&height=44&lines=Hi+there!+I'm+Kayan+👋;Builder.+Leader.+Engineer.;Welcome+to+my+GitHub!)](https://git.io/typing-svg)
+[![Typing SVG](assets/intro.svg)](https://git.io/typing-svg)
 
 
 
@@ -10,15 +10,15 @@
 
 <p>
   <a href="https://committers.top/uk#KayanShah">
-    <img src="https://user-badge.committers.top/uk/KayanShah.svg" alt="Committers.top badge" />
+    <img src="assets/committers-rank.svg" alt="Committers.top badge" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=KayanShah&label=Profile+Views&color=007ec6&style=flat" alt="Profile Views" />
+  <img src="assets/profile-views.svg" alt="Profile Views" />
   <a href="mailto:hi@kayanshah.com">
-    <img src="https://img.shields.io/badge/Email-007ec6?style=flat&logo=icloud&logoColor=white" alt="Email" />
+    <img src="assets/email.svg" alt="Email" />
   </a>
-  <img src="https://gh.kayanshah.com/badge/api/thank-you?_username=KayanShah&_color=007ec6&v=21122026" alt="Thank you" />
-  <img src="https://gh.kayanshah.com/badge/api/goal?_username=KayanShah&_color=007ec6&v=21122026" alt="Follower goal" />
-  <img src="https://gh.kayanshah.com/badge/api/stars?_username=KayanShah&_color=007ec6&v=21122026" alt="GitHub stars" />
+  <img src="assets/thank-you.svg" alt="Thank you" />
+  <img src="assets/follower-goal.svg" alt="Follower goal" />
+  <img src="assets/github-stars.svg" alt="GitHub stars" />
 </p>
 
 
@@ -37,13 +37,13 @@ I'm **Kayan Shah** – a student engineer and programmer based in London. I buil
 
 <p align="center">
   <!-- <img src="https://githubcard.com/KayanShah.svg?d=TSbmwzw5" alt="GitHub Streak" height="99.4px" /> -->
-  <img src="https://gh.kayanshah.com/streak?user=KayanShah&theme=nord&hide_border=true&t=21122026" height="99.4px" alt="KayanShah's GitHub streak stats" />
+  <img src="assets/streak.svg" height="99.4px" alt="KayanShah's GitHub streak stats" />
   
-  <img src="https://gh.kayanshah.com/cards/api/cards/stats?username=KayanShah&theme=nord_dark&t=21122026" width="20%" alt="KayanShah's GitHub stats summary" />
+  <img src="assets/stats.svg" width="20%" alt="KayanShah's GitHub stats summary" />
   
-  <img src="https://gh.kayanshah.com/cards/api/cards/most-commit-language?username=KayanShah&theme=nord_dark&t=21122026" width="20%" alt="KayanShah's most-used languages" />
+  <img src="assets/top-languages.svg" width="20%" alt="KayanShah's most-used languages" />
   
-  <img src="https://gh.kayanshah.com/cards/api/cards/productive-time?username=KayanShah&theme=nord_dark&utcOffset=0&t=21122026" width="20%" alt="KayanShah's most productive time of day" />
+  <img src="assets/productive-time.svg" width="20%" alt="KayanShah's most productive time of day" />
 </p>
 
 ---
@@ -83,68 +83,68 @@ I'm **Kayan Shah** – a student engineer and programmer based in London. I buil
 ## Tech Stack
  
 **Languages**
-![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
-![Swift](https://img.shields.io/badge/Swift-F54A2A?style=flat-square&logo=swift&logoColor=white)
-![SwiftUI](https://img.shields.io/badge/SwiftUI-0D96F6?style=flat-square&logo=swift&logoColor=white)
-![Xcode](https://img.shields.io/badge/Xcode-147EFB?style=flat-square&logo=xcode&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Markdown](https://img.shields.io/badge/Markdown-000000?style=flat-square&logo=markdown&logoColor=white)
+![Python](assets/tech/python.svg)
+![Swift](assets/tech/swift.svg)
+![SwiftUI](assets/tech/swiftui.svg)
+![Xcode](assets/tech/xcode.svg)
+![C++](assets/tech/c-plus-plus.svg)
+![Arduino](assets/tech/arduino.svg)
+![SQL](assets/tech/sql.svg)
+![Markdown](assets/tech/markdown.svg)
 
 **Engineering & CAD**
-![Onshape](https://img.shields.io/badge/Onshape-64bc4f?style=flat-square&logo=onshape&logoColor=white)
-![Fusion 360](https://img.shields.io/badge/Fusion%20360-FF6C00?style=flat-square&logo=autodesk&logoColor=white)
-![Techsoft 2D Design](https://img.shields.io/badge/Techsoft%202D%20Design-4B9CD3?style=flat-square&logoColor=white)
-![3D Printing](https://img.shields.io/badge/3D%20Printing-FF6F00?style=flat-square)
-![Laser Cutting](https://img.shields.io/badge/Laser%20Cutting-FF3C00?style=flat-square)
-![Electronics](https://img.shields.io/badge/Electronics-F0DB4F?style=flat-square)
-![Soldering](https://img.shields.io/badge/Soldering-silver?style=flat-square)
-![Elegoo](https://img.shields.io/badge/Elegoo-0078D4?style=flat-square&logo=elegoo&logoColor=white)
-![Bambu Lab](https://img.shields.io/badge/Bambu%20Lab-00AE42?style=flat-square&logo=bambulab&logoColor=white)
+![Onshape](assets/tech/onshape.svg)
+![Fusion 360](assets/tech/fusion-360.svg)
+![Techsoft 2D Design](assets/tech/techsoft-2d-design.svg)
+![3D Printing](assets/tech/3d-printing.svg)
+![Laser Cutting](assets/tech/laser-cutting.svg)
+![Electronics](assets/tech/electronics.svg)
+![Soldering](assets/tech/soldering.svg)
+![Elegoo](assets/tech/elegoo.svg)
+![Bambu Lab](assets/tech/bambu-lab.svg)
 
 **AI & APIs**
-![Anthropic](https://img.shields.io/badge/Anthropic-3C3C3C?style=flat-square&logo=anthropic&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-F5F5F5?style=flat-square&logo=openai&logoColor=000000)
-![Google Gemini](https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=google&logoColor=white)
-![Grok](https://img.shields.io/badge/Grok-111111?style=flat-square&logo=xdotai&logoColor=white)
-![NewsAPI](https://img.shields.io/badge/NewsAPI-FF9900?style=flat-square)
-![Yahoo Finance](https://img.shields.io/badge/Yahoo%20Finance-6001D2?style=flat-square&logo=yahoo&logoColor=white)
-![Suno](https://img.shields.io/badge/Suno-000000?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+U3VubzwvdGl0bGU+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0xNi41IDBDMjAuNjQyIDAgMjQgNS4zNzMgMjQgMTJoLTljMCA2LjYyNy0zLjM1OCAxMi03LjUwMTJDMy4zNTggMjQgMCAxOC42MjcgMCAxMmg5YzAtNi42MjcgMy4zNTgtMTIgNy41LTEyWiIvPjwvc3ZnPgo=)
+![Anthropic](assets/tech/anthropic.svg)
+![Ollama](assets/tech/ollama.svg)
+![OpenAI](assets/tech/openai.svg)
+![Google Gemini](assets/tech/google-gemini.svg)
+![Grok](assets/tech/grok.svg)
+![NewsAPI](assets/tech/newsapi.svg)
+![Yahoo Finance](assets/tech/yahoo-finance.svg)
+![Suno](assets/tech/suno.svg)
 
 **Cloud & Hosting**
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Odoo](https://img.shields.io/badge/Odoo-7A92B2?style=flat-square&logo=odoo&logoColor=white)
-![Lovable](https://img.shields.io/badge/Lovable-F24E6A?style=flat-square&logo=heart&logoColor=white)
-![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-222222?style=flat-square&logo=github&logoColor=white)
+![Vercel](assets/tech/vercel.svg)
+![Odoo](assets/tech/odoo.svg)
+![Lovable](assets/tech/lovable.svg)
+![GitHub Pages](assets/tech/github-pages.svg)
 
 **Design & Creative**
-![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white)
-![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=flat-square&logo=adobephotoshop&logoColor=white)
-![Photopea](https://img.shields.io/badge/Photopea-18A497?style=flat-square&logo=photopea&logoColor=white)
-![Adobe](https://img.shields.io/badge/Adobe-FF0000?style=flat-square&logo=adobe&logoColor=white)
+![Canva](assets/tech/canva.svg)
+![Photoshop](assets/tech/photoshop.svg)
+![Photopea](assets/tech/photopea.svg)
+![Adobe](assets/tech/adobe.svg)
 
 **Platforms & Hardware**
-![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-C51A4A?style=flat-square&logo=raspberrypi&logoColor=white)
-![VEX Robotics](https://img.shields.io/badge/VEX%20Robotics-ED1C24?style=flat-square&logoColor=white)
-![Mac](https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows11&logoColor=white)
-![nVIDIA](https://img.shields.io/badge/nVIDIA-76B900?style=flat-square&logo=nvidia&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Debian](https://img.shields.io/badge/Debian-A81D33?style=flat-square&logo=debian&logoColor=white)
-![Greenpower](https://img.shields.io/badge/Greenpower-3CA843?style=flat-square&logo=greenpower&logoColor=white)
+![Raspberry Pi](assets/tech/raspberry-pi.svg)
+![VEX Robotics](assets/tech/vex-robotics.svg)
+![Mac](assets/tech/mac.svg)
+![Windows](assets/tech/windows.svg)
+![nVIDIA](assets/tech/nvidia.svg)
+![Linux](assets/tech/linux.svg)
+![Debian](assets/tech/debian.svg)
+![Greenpower](assets/tech/greenpower.svg)
 
 ---
 
 <p align="center">
   <a href="https://github.com/KayanShah/PLFantasyBot2026-27">
-    <img src="https://gh.kayanshah.com/pin/api/pin/?username=KayanShah&repo=PLFantasyBot2026-27&theme=nord&bg_color=0F3460&hide_border=true&t=21122026" alt="PLFantasyBot2026-27 repo card" />
+    <img src="assets/plfantasybot.svg" alt="PLFantasyBot2026-27 repo card" />
   </a>
   &nbsp;
   
   <a href="https://github.com/KayanShah/File-Share">
-    <img src="https://gh.kayanshah.com/pin/api/pin/?username=KayanShah&repo=File-Share&theme=nord&bg_color=0F3460&hide_border=true&t=21122026" alt="File-Share repo card" />
+    <img src="assets/file-share.svg" alt="File-Share repo card" />
   </a>
 </p>
 
@@ -171,23 +171,23 @@ Make sure to check out our [Habs Gliders Repositories](https://github.com/habs-g
 *Thanks for visiting – check out my public repos below. Much more to come!*
 
 <p align="center">
-  <img src="https://gh.kayanshah.com/graph/graph?username=KayanShah&bg_color=2e3440&color=d8dee9&line=80a1c1&point=ffffff&area=true&area_color=61778f&hide_border=true&t=21122026" width="50%" alt="KayanShah's contribution activity graph"/>
+  <img src="assets/activity-graph.svg" width="50%" alt="KayanShah's contribution activity graph"/>
 </p>
 
 <p align="center">
-  <img src="https://github-trophies.vercel.app/?username=KayanShah&theme=monokai&no-frame=false&no-bg=false&margin-w=4&t=21122026" width="50%" alt="KayanShah's GitHub trophies"/>
+  <img src="assets/trophies.svg" width="50%" alt="KayanShah's GitHub trophies"/>
 </p>
 
 <p align="center">
-  <img src="https://gh.kayanshah.com/chart/80a1c1/KayanShah?t=21122026" alt="KayanShah's GitHub chart" width="50%"/>
+  <img src="assets/contribution-chart.svg" alt="KayanShah's GitHub chart" width="50%"/>
 </p>
 
 <p align="center">
-  <img src="https://ghcommits.com/api/badge/KayanShah.svg" alt="GitHub Commit Rank" />
+  <img src="assets/github-commit-rank.svg" alt="GitHub Commit Rank" />
 </p>
 
 <p align="center">
-  <img src="https://status.kayanshah.com/api/widget/badge?all=1&r=14" alt="System status" />
+  <img src="assets/system-status.svg" alt="System status" />
 </p>
 
 <details>
@@ -258,5 +258,5 @@ Format: [DD/MM/YY] -> Dynamic Parameter String
 - [07/12/26] -> v=07122026 / t=07122026
 - [08/12/26] -> v=08122026 / t=08122026
 - [15/12/26] -> v=15122026 / t=15122026
-- [21/12/26] -> v=21122026 / t=21122026   (Current)
+- [21/12/26] -> v=21122026 / t=21122026   (Last dynamic refresh)
 ************************************************************ -->

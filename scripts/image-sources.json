@@ -1,0 +1,297 @@
+{
+  "committers-rank": {
+    "url": "https://user-badge.committers.top/uk/KayanShah.svg",
+    "mode": "text",
+    "expected": "committers.top rank"
+  },
+  "profile-views": {
+    "url": "https://komarev.com/ghpvc/?username=KayanShah&label=Profile+Views&color=007ec6&style=flat",
+    "mode": "fixed",
+    "expected": "Profile Views"
+  },
+  "email": {
+    "url": "https://img.shields.io/badge/Email-007ec6?style=flat&logo=icloud&logoColor=white",
+    "mode": "fixed",
+    "expected": "Email"
+  },
+  "thank-you": {
+    "url": "https://gh.kayanshah.com/badge/api/thank-you?_username=KayanShah&_color=007ec6&v={hour}",
+    "mode": "text",
+    "expected": "Thank you for"
+  },
+  "follower-goal": {
+    "url": "https://gh.kayanshah.com/badge/api/goal?_username=KayanShah&_color=007ec6&v={hour}",
+    "mode": "text",
+    "expected": "New goal"
+  },
+  "github-stars": {
+    "url": "https://gh.kayanshah.com/badge/api/stars?_username=KayanShah&_color=007ec6&v={hour}",
+    "mode": "text",
+    "expected": "Total stars"
+  },
+  "streak": {
+    "url": "https://gh.kayanshah.com/streak?user=KayanShah&theme=nord&hide_border=true&t={hour}",
+    "mode": "streak",
+    "expected": "Total Contributions"
+  },
+  "stats": {
+    "url": "https://gh.kayanshah.com/cards/api/cards/stats?username=KayanShah&theme=nord_dark&t={hour}",
+    "mode": "text",
+    "expected": "Total Stars"
+  },
+  "top-languages": {
+    "url": "https://gh.kayanshah.com/cards/api/cards/most-commit-language?username=KayanShah&theme=nord_dark&t={hour}",
+    "mode": "text",
+    "expected": "Top Languages by Commit"
+  },
+  "productive-time": {
+    "url": "https://gh.kayanshah.com/cards/api/cards/productive-time?username=KayanShah&theme=nord_dark&utcOffset=0&t={hour}",
+    "mode": "productive",
+    "expected": "Commits (UTC"
+  },
+  "plfantasybot": {
+    "url": "https://gh.kayanshah.com/pin/api/pin/?username=KayanShah&repo=PLFantasyBot2026-27&theme=nord&bg_color=0F3460&hide_border=true&t={hour}",
+    "mode": "text",
+    "expected": "PLFantasyBot2026-27"
+  },
+  "file-share": {
+    "url": "https://gh.kayanshah.com/pin/api/pin/?username=KayanShah&repo=File-Share&theme=nord&bg_color=0F3460&hide_border=true&t={hour}",
+    "mode": "text",
+    "expected": "File-Share"
+  },
+  "activity-graph": {
+    "url": "https://gh.kayanshah.com/graph/graph?username=KayanShah&bg_color=2e3440&color=d8dee9&line=80a1c1&point=ffffff&area=true&area_color=61778f&hide_border=true&t={hour}",
+    "mode": "graph",
+    "expected": "Contribution Graph"
+  },
+  "trophies": {
+    "url": "https://github-trophies.vercel.app/?username=KayanShah&theme=monokai&no-frame=false&no-bg=false&margin-w=4&t={hour}",
+    "mode": "text",
+    "expected": "MultiLanguage"
+  },
+  "contribution-chart": {
+    "url": "https://gh.kayanshah.com/chart/80a1c1/KayanShah?t={hour}",
+    "mode": "calendar",
+    "expected": "data-score"
+  },
+  "github-commit-rank": {
+    "url": "https://ghcommits.com/api/badge/KayanShah.svg",
+    "mode": "text",
+    "expected": "Ranked #"
+  },
+  "system-status": {
+    "url": "https://status.kayanshah.com/api/widget/badge?all=1&r=14",
+    "mode": "status",
+    "expected": "Status:"
+  },
+  "intro": {
+    "url": "https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=3500&pause=1000&color=0F3460&width=560&height=44&lines=Hi+there!+I'm+Kayan+👋;Builder.+Leader.+Engineer.;Welcome+to+my+GitHub!",
+    "mode": "fixed",
+    "expected": "Hi there!"
+  },
+  "tech/python": {
+    "url": "https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54",
+    "mode": "fixed",
+    "expected": "Python"
+  },
+  "tech/swift": {
+    "url": "https://img.shields.io/badge/Swift-F54A2A?style=flat-square&logo=swift&logoColor=white",
+    "mode": "fixed",
+    "expected": "Swift"
+  },
+  "tech/swiftui": {
+    "url": "https://img.shields.io/badge/SwiftUI-0D96F6?style=flat-square&logo=swift&logoColor=white",
+    "mode": "fixed",
+    "expected": "SwiftUI"
+  },
+  "tech/xcode": {
+    "url": "https://img.shields.io/badge/Xcode-147EFB?style=flat-square&logo=xcode&logoColor=white",
+    "mode": "fixed",
+    "expected": "Xcode"
+  },
+  "tech/c-plus-plus": {
+    "url": "https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white",
+    "mode": "fixed",
+    "expected": "C++"
+  },
+  "tech/arduino": {
+    "url": "https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white",
+    "mode": "fixed",
+    "expected": "Arduino"
+  },
+  "tech/sql": {
+    "url": "https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white",
+    "mode": "fixed",
+    "expected": "SQL"
+  },
+  "tech/markdown": {
+    "url": "https://img.shields.io/badge/Markdown-000000?style=flat-square&logo=markdown&logoColor=white",
+    "mode": "fixed",
+    "expected": "Markdown"
+  },
+  "tech/onshape": {
+    "url": "https://img.shields.io/badge/Onshape-64bc4f?style=flat-square&logo=onshape&logoColor=white",
+    "mode": "fixed",
+    "expected": "Onshape"
+  },
+  "tech/fusion-360": {
+    "url": "https://img.shields.io/badge/Fusion%20360-FF6C00?style=flat-square&logo=autodesk&logoColor=white",
+    "mode": "fixed",
+    "expected": "Fusion 360"
+  },
+  "tech/techsoft-2d-design": {
+    "url": "https://img.shields.io/badge/Techsoft%202D%20Design-4B9CD3?style=flat-square&logoColor=white",
+    "mode": "fixed",
+    "expected": "Techsoft 2D Design"
+  },
+  "tech/3d-printing": {
+    "url": "https://img.shields.io/badge/3D%20Printing-FF6F00?style=flat-square",
+    "mode": "fixed",
+    "expected": "3D Printing"
+  },
+  "tech/laser-cutting": {
+    "url": "https://img.shields.io/badge/Laser%20Cutting-FF3C00?style=flat-square",
+    "mode": "fixed",
+    "expected": "Laser Cutting"
+  },
+  "tech/electronics": {
+    "url": "https://img.shields.io/badge/Electronics-F0DB4F?style=flat-square",
+    "mode": "fixed",
+    "expected": "Electronics"
+  },
+  "tech/soldering": {
+    "url": "https://img.shields.io/badge/Soldering-silver?style=flat-square",
+    "mode": "fixed",
+    "expected": "Soldering"
+  },
+  "tech/elegoo": {
+    "url": "https://img.shields.io/badge/Elegoo-0078D4?style=flat-square&logo=elegoo&logoColor=white",
+    "mode": "fixed",
+    "expected": "Elegoo"
+  },
+  "tech/bambu-lab": {
+    "url": "https://img.shields.io/badge/Bambu%20Lab-00AE42?style=flat-square&logo=bambulab&logoColor=white",
+    "mode": "fixed",
+    "expected": "Bambu Lab"
+  },
+  "tech/anthropic": {
+    "url": "https://img.shields.io/badge/Anthropic-3C3C3C?style=flat-square&logo=anthropic&logoColor=white",
+    "mode": "fixed",
+    "expected": "Anthropic"
+  },
+  "tech/ollama": {
+    "url": "https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white",
+    "mode": "fixed",
+    "expected": "Ollama"
+  },
+  "tech/openai": {
+    "url": "https://img.shields.io/badge/OpenAI-F5F5F5?style=flat-square&logo=openai&logoColor=000000",
+    "mode": "fixed",
+    "expected": "OpenAI"
+  },
+  "tech/google-gemini": {
+    "url": "https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=google&logoColor=white",
+    "mode": "fixed",
+    "expected": "Gemini"
+  },
+  "tech/grok": {
+    "url": "https://img.shields.io/badge/Grok-111111?style=flat-square&logo=xdotai&logoColor=white",
+    "mode": "fixed",
+    "expected": "Grok"
+  },
+  "tech/newsapi": {
+    "url": "https://img.shields.io/badge/NewsAPI-FF9900?style=flat-square",
+    "mode": "fixed",
+    "expected": "NewsAPI"
+  },
+  "tech/yahoo-finance": {
+    "url": "https://img.shields.io/badge/Yahoo%20Finance-6001D2?style=flat-square&logo=yahoo&logoColor=white",
+    "mode": "fixed",
+    "expected": "Yahoo Finance"
+  },
+  "tech/suno": {
+    "url": "https://img.shields.io/badge/Suno-000000?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+U3VubzwvdGl0bGU+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0xNi41IDBDMjAuNjQyIDAgMjQgNS4zNzMgMjQgMTJoLTljMCA2LjYyNy0zLjM1OCAxMi03LjUwMTJDMy4zNTggMjQgMCAxOC42MjcgMCAxMmg5YzAtNi42MjcgMy4zNTgtMTIgNy41LTEyWiIvPjwvc3ZnPgo=",
+    "mode": "fixed",
+    "expected": "Suno"
+  },
+  "tech/vercel": {
+    "url": "https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white",
+    "mode": "fixed",
+    "expected": "Vercel"
+  },
+  "tech/odoo": {
+    "url": "https://img.shields.io/badge/Odoo-7A92B2?style=flat-square&logo=odoo&logoColor=white",
+    "mode": "fixed",
+    "expected": "Odoo"
+  },
+  "tech/lovable": {
+    "url": "https://img.shields.io/badge/Lovable-F24E6A?style=flat-square&logo=heart&logoColor=white",
+    "mode": "fixed",
+    "expected": "Lovable"
+  },
+  "tech/github-pages": {
+    "url": "https://img.shields.io/badge/GitHub%20Pages-222222?style=flat-square&logo=github&logoColor=white",
+    "mode": "fixed",
+    "expected": "GitHub Pages"
+  },
+  "tech/canva": {
+    "url": "https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white",
+    "mode": "fixed",
+    "expected": "Canva"
+  },
+  "tech/photoshop": {
+    "url": "https://img.shields.io/badge/Photoshop-31A8FF?style=flat-square&logo=adobephotoshop&logoColor=white",
+    "mode": "fixed",
+    "expected": "Photoshop"
+  },
+  "tech/photopea": {
+    "url": "https://img.shields.io/badge/Photopea-18A497?style=flat-square&logo=photopea&logoColor=white",
+    "mode": "fixed",
+    "expected": "Photopea"
+  },
+  "tech/adobe": {
+    "url": "https://img.shields.io/badge/Adobe-FF0000?style=flat-square&logo=adobe&logoColor=white",
+    "mode": "fixed",
+    "expected": "Adobe"
+  },
+  "tech/raspberry-pi": {
+    "url": "https://img.shields.io/badge/Raspberry%20Pi-C51A4A?style=flat-square&logo=raspberrypi&logoColor=white",
+    "mode": "fixed",
+    "expected": "Raspberry Pi"
+  },
+  "tech/vex-robotics": {
+    "url": "https://img.shields.io/badge/VEX%20Robotics-ED1C24?style=flat-square&logoColor=white",
+    "mode": "fixed",
+    "expected": "VEX Robotics"
+  },
+  "tech/mac": {
+    "url": "https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white",
+    "mode": "fixed",
+    "expected": "macOS"
+  },
+  "tech/windows": {
+    "url": "https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows11&logoColor=white",
+    "mode": "fixed",
+    "expected": "Windows"
+  },
+  "tech/nvidia": {
+    "url": "https://img.shields.io/badge/nVIDIA-76B900?style=flat-square&logo=nvidia&logoColor=white",
+    "mode": "fixed",
+    "expected": "nVIDIA"
+  },
+  "tech/linux": {
+    "url": "https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black",
+    "mode": "fixed",
+    "expected": "Linux"
+  },
+  "tech/debian": {
+    "url": "https://img.shields.io/badge/Debian-A81D33?style=flat-square&logo=debian&logoColor=white",
+    "mode": "fixed",
+    "expected": "Debian"
+  },
+  "tech/greenpower": {
+    "url": "https://img.shields.io/badge/Greenpower-3CA843?style=flat-square&logo=greenpower&logoColor=white",
+    "mode": "fixed",
+    "expected": "Greenpower"
+  }
+}
