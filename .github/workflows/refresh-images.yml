@@ -3,7 +3,12 @@ name: Refresh profile images
 on:
   schedule:
     - cron: '0 * * * *'
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      force:
+        description: Refresh every stat, ignoring the small-change threshold
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -24,7 +29,7 @@ jobs:
         with:
           python-version: '3.12'
       - name: Refresh images
-        run: python3 scripts/refresh-images.py
+        run: python3 scripts/refresh-images.py ${{ inputs.force && '--force' || '' }}
       - name: Commit and push updated images
         shell: bash
         run: |
