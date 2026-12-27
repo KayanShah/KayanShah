@@ -31,7 +31,7 @@
 > Bumping the value to the current date changes the URL, so Camo treats it as a new image and fetches it fresh instead of re-serving the pinned copy. A running record of every bump is kept in the cache refresh history log at the bottom of `README.md`.
 >
 > ### Maintenance
-> This is a mitigation, not an upstream fix. The weekly bump is now automated by [`.github/workflows/refresh-cache.yml`](.github/workflows/refresh-cache.yml), which runs [`scripts/bump-cache.mjs`](scripts/bump-cache.mjs) every Monday and updates the history log in `README.md`. To force a bump between runs, trigger the workflow manually or run `node scripts/bump-cache.mjs` locally.
+> Static README images have replaced the weekly cache bump. For current refresh instructions, see [Refresh the profile images](scripts/README.md).
 >
 > ### Closing statement
 > Closed 2026-08-27 after a six-week monitoring window with no recurrence. The last loading failure was logged on 2026-07-11; every weekly cache bump since (2026-07-30, 2026-08-12, 2026-08-18, 2026-08-27) has left the cards and badges rendering reliably on both web and the iOS app. No root-cause fix is possible from this repo — the failure originates in GitHub's Camo cache and in upstream generator cold-starts, neither of which we control — so the dated cache-busting parameter is accepted as the permanent resolution. This issue will be reopened only if the failures return and a cache bump no longer clears them.
@@ -159,16 +159,15 @@
 >
 > ### Resolution
 > Built two things to remove the manual step:
-> - [`scripts/bump-cache.mjs`](https://github.com/KayanShah/KayanShah/blob/main/scripts/bump-cache.mjs) — a dependency-free Node script that rewrites every `t=`/`v=` date on the stat-card and badge URLs in `README.md`, and moves the `(Current)` marker in the cache refresh history log onto a fresh dated line. Idempotent — a same-day re-run is a no-op — and takes an optional `--date DD/MM/YYYY` for backfills.
-> - [`.github/workflows/refresh-cache.yml`](https://github.com/KayanShah/KayanShah/blob/main/.github/workflows/refresh-cache.yml) — runs that script every Monday at 06:17 UTC (plus manual `workflow_dispatch`), and only commits `README.md` if the script actually changed something.
+> - [`scripts/bump-cache.mjs`](https://github.com/KayanShah/KayanShah/blob/f0c553159c81b05bf177f563fb6c1201c013cf40/scripts/bump-cache.mjs) — a dependency-free Node script that rewrote the `t=`/`v=` dates in `README.md` and updated the cache refresh history.
+> - [`.github/workflows/refresh-cache.yml`](https://github.com/KayanShah/KayanShah/blob/f0c553159c81b05bf177f563fb6c1201c013cf40/.github/workflows/refresh-cache.yml) — ran the script every Monday at 06:17 UTC and committed only when `README.md` changed.
 >
 > ### Maintenance
-> Workflow commits land as `github-actions[bot]` via the default `GITHUB_TOKEN`, so they don't count toward the profile contribution graph — an accepted trade-off, since the goal was removing the manual chore, not commit credit. To force a bump between scheduled runs, trigger the workflow manually from the Actions tab, or run `node scripts/bump-cache.mjs` locally.
+> The weekly workflow was retired when static images replaced the external image URLs. See [Refresh the profile images](scripts/README.md) for the replacement.
 >
 > ### Closing statement
-> Closed 2026-09-16. The weekly workflow now keeps the cache-busting date current without manual intervention, and #1's Maintenance note points at it. Reopen if the workflow stops running, or if a card or badge goes stale despite a recent automated bump.
+> Closed 2026-09-16 after the weekly workflow removed the need for manual cache bumps.
 >
-
 
 
 
