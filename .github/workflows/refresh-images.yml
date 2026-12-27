@@ -1,0 +1,37 @@
+name: Refresh profile images
+
+on:
+  schedule:
+    - cron: '0 * * * *'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-profile-images
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Refresh images
+        run: python3 scripts/refresh-images.py
+      - name: Commit and push updated images
+        shell: bash
+        run: |
+          git add -- assets/
+          if git diff --cached --quiet; then
+            echo "No image refresh to commit."
+            exit 0
+          fi
+          git -c user.name=KayanShah -c user.email=hi@kayanshah.com commit -m "Update profile stats"
+          git push origin HEAD:main

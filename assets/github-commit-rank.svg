@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+  width="326" height="28"
+  viewBox="0 0 326 28"
+  role="img" aria-label="Ranked #300 by GitHub commits on ghcommits.com">
+  <title>Ranked #300 by GitHub commits on ghcommits.com</title>
+  <defs>
+    <clipPath id="badge-clip">
+      <rect width="326" height="28" rx="6" ry="6"/>
+    </clipPath>
+  </defs>
+  <rect width="326" height="28" rx="6" ry="6" fill="#24292f"/>
+  <g clip-path="url(#badge-clip)">
+    <rect x="0" y="0" width="53" height="28" fill="#1f6feb"/>
+    <rect x="47" y="0" width="6" height="28" fill="#1f6feb"/>
+  </g>
+  <text
+    x="27" y="15"
+    font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif"
+    font-size="13"
+    font-weight="700"
+    fill="#ffffff"
+    text-anchor="middle"
+    dominant-baseline="central"
+    aria-hidden="true">
+    #300
+  </text>
+  <text
+    x="190" y="15"
+    font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif"
+    font-size="11"
+    font-weight="500"
+    fill="#e6edf3"
+    text-anchor="middle"
+    dominant-baseline="central"
+    aria-hidden="true">
+    Top 41% by GitHub commits · ghcommits.com
+  </text>
+</svg>
