@@ -7,9 +7,10 @@ python3 scripts/refresh-images.py
 ```
 
 The command snapshots the original image providers listed in `image-sources.json`.
-It does not need a GitHub token. For an hourly job, commit changes under `assets/`
-and push only when the command succeeds and that directory has changes. The
-script itself does not commit, push or schedule anything.
+The script itself does not need a GitHub token, commit, or push. The
+[Refresh profile images workflow](../.github/workflows/refresh-images.yml) runs
+it hourly and on demand from `main`, then commits any changes under `assets/`
+and pushes to `main` with the repository's Actions token.
 
 - On normal runs, a meaningful label change or a numeric change of at least 10
   updates an image. Use `--threshold 5` to change the numeric threshold. Chart
