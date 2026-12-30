@@ -151,15 +151,17 @@ I'm **Kayan Shah** – a student engineer and programmer based in London. I buil
 ---
 
 ## 2026 Goals
-- [ ] Continue contributing to **open source**
-- [ ] Ship a public project with **20+ stars** *[please star File-Share](https://github.com/KayanShah/File-Share)*
+- [x] Win a **[judged award at VEX World Championships](https://habs-gliders-34071b.vercel.app/)** *(won the Judges Award at VEX Worlds 2026)*
+- [x] Create my own technology company, **[KS Dev Solutions](https://ksdev.org.uk/)**
+- [x] Join an AI startup, **[SimplyTK](https://simplytk.com/)**
+- [x] Do research with a professor *([details](https://lnkd.in/p/ejs6xx_w))*
+- [x] Continue contributing to open source *(made 3,100+ commits, and contributed to top repositories such as [Committers.top](https://github.com/ashkulz/committers.top), which has over 850 stars)*
+- [x] Become a **[top 256 GitHub committer in the UK](https://committers.top/uk#KayanShah)** *(#153 as of December 2026)*
 - [x] Reach **[1,000 GitHub followers](https://github.com/kayanshah)**
-- [x] Win a **[judged award at VEX World Championships](https://habs-gliders-34071b.vercel.app)** *(Won the Judges Award at VEX Worlds 2026)*
 - [x] Create and deploy a **[portfolio website](https://www.kayanshah.com/)**
-- [x] Become a **[top 256 GitHub committer in the UK](https://committers.top/uk#KayanShah)** (Requires 350 followers)
-- ~~Reach **Greenpower International Finals 2026** — back‑to‑back~~
-
-
+- [x] Publish an npm package, **[py2pdf](https://github.com/KayanShah/py2pdf)**
+- [ ] ~~Ship a public project with 20+ stars *([please star File-Share](https://github.com/KayanShah/File-Share))*~~
+- [ ] ~~Reach the Greenpower International Finals 2026, back-to-back~~
 ---
 
 🤝 Shoutout to [**@PanshulVempalli**](https://github.com/PanshulVempalli) — go check out his profile! I do loads of projects with him!
